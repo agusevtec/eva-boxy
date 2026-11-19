@@ -174,7 +174,7 @@ Add the repository or library directory to your `platformio.ini`:
 
 ```ini
 lib_deps =
-    [https://github.com/your-org/eva-boxy.git](https://github.com/your-org/eva-boxy.git)
+    [https://github.com/agusevtec/eva-boxy.git](https://github.com/agusevtec/eva-boxy.git)
 ```
 
 
