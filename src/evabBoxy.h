@@ -32,11 +32,22 @@ namespace evab
         {
             static TFont font;
             static TScreen screen(&font, args...);
-            auto instance = Instance();
-            instance->mScreen = &screen;
-            instance->mGround = aGround;
-            if (instance->mGround)
-                instance->mGround->Draw(instance->mScreen, {0, 0}, instance->mScreen->Size(), 1);
+            begin(&screen, aGround);
+        }
+
+        /**
+         * @brief Initializes the Boxy system with a screen and ground element
+         *
+         * @tparam TScreen Screen type to use
+         * @tparam Args Additional arguments for screen constructor
+         * @param aGround Base element to display
+         * @param args Arguments forwarded to screen constructor
+         */
+        template <class TScreen, typename... Args>
+        static void Begin(ElementBase *aGround, Args &&...args)
+        {
+            static TScreen screen(args...);
+            begin(&screen, aGround);
         }
 
         /**
@@ -70,6 +81,14 @@ namespace evab
 
     private:
         /**
+         * @brief Common setup logic for all Begin overloads
+         *
+         * @param aScreen Screen instance to install
+         * @param aGround Ground element to display
+         */
+        static void begin(Screen *aScreen, ElementBase *aGround);
+
+        /**
          * @brief IHandler callback implementation
          *
          * @param void* Unused
@@ -80,6 +99,6 @@ namespace evab
     private:
         Screen *mScreen;                        ///< Current screen instance
         ElementBase *mGround;                   ///< Ground element being displayed
-        eva::DelayTimer mMessageTimer = {this}; ///< Timer for modal visibility
+        eva::DelayTimer mMessageTimer {this};   ///< Timer for modal visibility
     };
 }

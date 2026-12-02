@@ -16,6 +16,7 @@ Boxy *Boxy::Instance()
     static Boxy instance;
     return &instance;
 }
+
 Screen *Boxy::GetScreen()
 {
     auto instance = Instance();
@@ -56,4 +57,13 @@ void Boxy::invoke(void *, eva::CallbackInfo)
 {
     if (mGround && mScreen)
         mGround->Draw(mScreen, {0, 0}, mScreen->Size(), 1);
+}
+
+void Boxy::begin(Screen *aScreen, ElementBase *aGround)
+{
+    auto instance = Instance();
+    instance->mScreen = aScreen;
+    instance->mGround = aGround;
+    if (instance->mGround)
+        instance->mGround->Draw(instance->mScreen, {0, 0}, instance->mScreen->Size(), 1);
 }
