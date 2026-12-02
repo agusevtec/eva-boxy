@@ -1103,10 +1103,21 @@
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#function-begin" class="md-nav__link">
+  <a href="#function-begin-12" class="md-nav__link">
     <span class="md-ellipsis">
       
-        function Begin
+        function Begin [1/2]
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#function-begin-22" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        function Begin [2/2]
       
     </span>
   </a>
@@ -1200,7 +1211,11 @@
 <tbody>
 <tr>
 <td style="text-align: right;">void</td>
-<td style="text-align: left;"><a href="#function-begin"><strong>Begin</strong></a> (<a href="../classevab_1_1_element_base/"><strong>ElementBase</strong></a> * aGround, Args &amp;&amp;... args) <br><em>Initializes the</em> <a href="./"><em><strong>Boxy</strong></em></a> <em>system with a screen and ground element.</em></td>
+<td style="text-align: left;"><a href="#function-begin-12"><strong>Begin</strong></a> (<a href="../classevab_1_1_element_base/"><strong>ElementBase</strong></a> * aGround, Args &amp;&amp;... args) <br><em>Initializes the</em> <a href="./"><em><strong>Boxy</strong></em></a> <em>system with a screen and ground element.</em></td>
+</tr>
+<tr>
+<td style="text-align: right;">void</td>
+<td style="text-align: left;"><a href="#function-begin-22"><strong>Begin</strong></a> (<a href="../classevab_1_1_element_base/"><strong>ElementBase</strong></a> * aGround, Args &amp;&amp;... args) <br><em>Initializes the</em> <a href="./"><em><strong>Boxy</strong></em></a> <em>system with a screen and ground element.</em></td>
 </tr>
 <tr>
 <td style="text-align: right;"><a href="../classevab_1_1_screen/"><strong>Screen</strong></a> *</td>
@@ -1223,7 +1238,7 @@
 <h2 id="detailed-description">Detailed Description<a class="headerlink" href="#detailed-description" title="Permanent link">&para;</a></h2>
 <p><a href="./"><strong>Boxy</strong></a> is a singleton that provides global access to the display system, manages the current screen, and handles modal popups. </p>
 <h2 id="public-static-functions-documentation">Public Static Functions Documentation<a class="headerlink" href="#public-static-functions-documentation" title="Permanent link">&para;</a></h2>
-<h3 id="function-begin">function Begin<a class="headerlink" href="#function-begin" title="Permanent link">&para;</a></h3>
+<h3 id="function-begin-12">function Begin [1/2]<a class="headerlink" href="#function-begin-12" title="Permanent link">&para;</a></h3>
 <p><em>Initializes the</em> <a href="./"><em><strong>Boxy</strong></em></a> <em>system with a screen and ground element.</em></p>
 <div class="codehilite"><pre><span></span><code><span class="k">template</span><span class="o">&lt;</span><span class="k">class</span><span class="w"> </span><span class="nc">TScreen</span><span class="p">,</span><span class="w"> </span><span class="k">class</span><span class="w"> </span><span class="nc">TFont</span><span class="p">,</span><span class="w"> </span><span class="k">typename</span><span class="p">...</span><span class="w"> </span><span class="n">Args</span><span class="o">&gt;</span>
 <span class="k">static</span><span class="w"> </span><span class="kr">inline</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="n">evab</span><span class="o">::</span><span class="n">Boxy</span><span class="o">::</span><span class="n">Begin</span><span class="w"> </span><span class="p">(</span>
@@ -1236,6 +1251,27 @@
 <ul>
 <li><code>TScreen</code> <a href="../classevab_1_1_screen/"><strong>Screen</strong></a> type to use </li>
 <li><code>TFont</code> Font type to use </li>
+<li><code>Args</code> Additional arguments for screen constructor </li>
+</ul>
+<p><strong>Parameters:</strong></p>
+<ul>
+<li><code>aGround</code> Base element to display </li>
+<li><code>args</code> Arguments forwarded to screen constructor </li>
+</ul>
+<hr>
+
+<h3 id="function-begin-22">function Begin [2/2]<a class="headerlink" href="#function-begin-22" title="Permanent link">&para;</a></h3>
+<p><em>Initializes the</em> <a href="./"><em><strong>Boxy</strong></em></a> <em>system with a screen and ground element.</em></p>
+<div class="codehilite"><pre><span></span><code><span class="k">template</span><span class="o">&lt;</span><span class="k">class</span><span class="w"> </span><span class="nc">TScreen</span><span class="p">,</span><span class="w"> </span><span class="k">typename</span><span class="p">...</span><span class="w"> </span><span class="n">Args</span><span class="o">&gt;</span>
+<span class="k">static</span><span class="w"> </span><span class="kr">inline</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="n">evab</span><span class="o">::</span><span class="n">Boxy</span><span class="o">::</span><span class="n">Begin</span><span class="w"> </span><span class="p">(</span>
+<span class="w">    </span><span class="n">ElementBase</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="n">aGround</span><span class="p">,</span>
+<span class="w">    </span><span class="n">Args</span><span class="w"> </span><span class="o">&amp;&amp;</span><span class="p">...</span><span class="w"> </span><span class="n">args</span>
+<span class="p">)</span><span class="w"> </span>
+</code></pre></div>
+
+<p><strong>Template parameters:</strong></p>
+<ul>
+<li><code>TScreen</code> <a href="../classevab_1_1_screen/"><strong>Screen</strong></a> type to use </li>
 <li><code>Args</code> Additional arguments for screen constructor </li>
 </ul>
 <p><strong>Parameters:</strong></p>

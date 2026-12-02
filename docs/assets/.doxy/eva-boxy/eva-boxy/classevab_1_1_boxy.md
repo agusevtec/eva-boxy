@@ -55,7 +55,8 @@ Inherits the following classes: eva::IHandler
 
 | Type | Name |
 | ---: | :--- |
-|  void | [**Begin**](#function-begin) ([**ElementBase**](classevab_1_1_element_base.md) \* aGround, Args &&... args) <br>_Initializes the_ [_**Boxy**_](classevab_1_1_boxy.md) _system with a screen and ground element._ |
+|  void | [**Begin**](#function-begin-12) ([**ElementBase**](classevab_1_1_element_base.md) \* aGround, Args &&... args) <br>_Initializes the_ [_**Boxy**_](classevab_1_1_boxy.md) _system with a screen and ground element._ |
+|  void | [**Begin**](#function-begin-22) ([**ElementBase**](classevab_1_1_element_base.md) \* aGround, Args &&... args) <br>_Initializes the_ [_**Boxy**_](classevab_1_1_boxy.md) _system with a screen and ground element._ |
 |  [**Screen**](classevab_1_1_screen.md) \* | [**GetScreen**](#function-getscreen) () <br>_Gets the current screen pointer._  |
 |  [**Boxy**](classevab_1_1_boxy.md) \* | [**Instance**](#function-instance) () <br>_Gets the singleton instance._  |
 |  void | [**Key**](#function-key) (Keys aKey) <br>_Forwards key events to the ground element._  |
@@ -98,7 +99,7 @@ Inherits the following classes: eva::IHandler
 
 
 
-### function Begin 
+### function Begin [1/2]
 
 _Initializes the_ [_**Boxy**_](classevab_1_1_boxy.md) _system with a screen and ground element._
 ```C++
@@ -118,6 +119,44 @@ static inline void evab::Boxy::Begin (
 
 * `TScreen` [**Screen**](classevab_1_1_screen.md) type to use 
 * `TFont` Font type to use 
+* `Args` Additional arguments for screen constructor 
+
+
+
+**Parameters:**
+
+
+* `aGround` Base element to display 
+* `args` Arguments forwarded to screen constructor 
+
+
+
+
+        
+
+<hr>
+
+
+
+### function Begin [2/2]
+
+_Initializes the_ [_**Boxy**_](classevab_1_1_boxy.md) _system with a screen and ground element._
+```C++
+template<class TScreen, typename... Args>
+static inline void evab::Boxy::Begin (
+    ElementBase * aGround,
+    Args &&... args
+) 
+```
+
+
+
+
+
+**Template parameters:**
+
+
+* `TScreen` [**Screen**](classevab_1_1_screen.md) type to use 
 * `Args` Additional arguments for screen constructor 
 
 

@@ -18,7 +18,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/evabBoxy.h" line="81" column="16" bodyfile="src/evabBoxy.h" bodystart="81" bodyend="-1"/>
+        <location file="src/evabBoxy.h" line="100" column="16" bodyfile="src/evabBoxy.h" bodystart="100" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classevab_1_1_boxy_1a19139a262d040ad6307416a87f1dcfbc" prot="private" static="no" mutable="no">
         <type><ref refid="classevab_1_1_element_base" kindref="compound">ElementBase</ref> *</type>
@@ -33,7 +33,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/evabBoxy.h" line="82" column="21" bodyfile="src/evabBoxy.h" bodystart="82" bodyend="-1"/>
+        <location file="src/evabBoxy.h" line="101" column="21" bodyfile="src/evabBoxy.h" bodystart="101" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="classevab_1_1_boxy_1add3cf5026659bdd377f6c99e5dd96214" prot="private" static="no" mutable="no">
         <type>eva::DelayTimer</type>
@@ -41,7 +41,7 @@
         <argsstring></argsstring>
         <name>mMessageTimer</name>
         <qualifiedname>evab::Boxy::mMessageTimer</qualifiedname>
-        <initializer>= {this}</initializer>
+        <initializer>{this}</initializer>
         <briefdescription>
 <para>Timer for modal visibility. </para>
         </briefdescription>
@@ -49,7 +49,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/evabBoxy.h" line="83" column="25" bodyfile="src/evabBoxy.h" bodystart="83" bodyend="83"/>
+        <location file="src/evabBoxy.h" line="102" column="25" bodyfile="src/evabBoxy.h" bodystart="102" bodyend="102"/>
       </memberdef>
     </sectiondef>
     <sectiondef kind="public-static-func">
@@ -130,7 +130,75 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/evabBoxy.h" line="31" column="21" bodyfile="src/evabBoxy.h" bodystart="31" bodyend="40"/>
+        <location file="src/evabBoxy.h" line="31" column="21" bodyfile="src/evabBoxy.h" bodystart="31" bodyend="36"/>
+      </memberdef>
+      <memberdef kind="function" id="classevab_1_1_boxy_1a6327f94fd8b73025996f84e1269f3da0" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type>class TScreen</type>
+          </param>
+          <param>
+            <type>typename...</type>
+            <declname>Args</declname>
+            <defname>Args</defname>
+          </param>
+        </templateparamlist>
+        <type>void</type>
+        <definition>static void evab::Boxy::Begin</definition>
+        <argsstring>(ElementBase *aGround, Args &amp;&amp;...args)</argsstring>
+        <name>Begin</name>
+        <qualifiedname>evab::Boxy::Begin</qualifiedname>
+        <param>
+          <type><ref refid="classevab_1_1_element_base" kindref="compound">ElementBase</ref> *</type>
+          <declname>aGround</declname>
+        </param>
+        <param>
+          <type>Args &amp;&amp;...</type>
+          <declname>args</declname>
+        </param>
+        <briefdescription>
+<para>Initializes the <ref refid="classevab_1_1_boxy" kindref="compound">Boxy</ref> system with a screen and ground element. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="templateparam"><parameteritem>
+<parameternamelist>
+<parametername>TScreen</parametername>
+</parameternamelist>
+<parameterdescription>
+<para><ref refid="classevab_1_1_screen" kindref="compound">Screen</ref> type to use </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>Args</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Additional arguments for screen constructor </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>aGround</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Base element to display </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>args</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Arguments forwarded to screen constructor </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/evabBoxy.h" line="47" column="21" bodyfile="src/evabBoxy.h" bodystart="47" bodyend="51"/>
       </memberdef>
       <memberdef kind="function" id="classevab_1_1_boxy_1a087c7b44197fde12c104519ac261a04e" prot="public" static="yes" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
@@ -159,7 +227,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/evabBoxy.h" line="47" column="21"/>
+        <location file="src/evabBoxy.h" line="58" column="21"/>
       </memberdef>
       <memberdef kind="function" id="classevab_1_1_boxy_1a412dad651445acc7bcd0e34de373dc99" prot="public" static="yes" const="no" explicit="no" inline="no" virt="non-virtual">
         <type><ref refid="classevab_1_1_screen" kindref="compound">Screen</ref> *</type>
@@ -177,7 +245,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/evabBoxy.h" line="54" column="23"/>
+        <location file="src/evabBoxy.h" line="65" column="23"/>
       </memberdef>
       <memberdef kind="function" id="classevab_1_1_boxy_1ad497c4dfe6634762aa2a1cee62a0e7a8" prot="public" static="yes" const="no" explicit="no" inline="no" virt="non-virtual">
         <type><ref refid="classevab_1_1_boxy" kindref="compound">Boxy</ref> *</type>
@@ -195,7 +263,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/evabBoxy.h" line="61" column="21"/>
+        <location file="src/evabBoxy.h" line="72" column="21"/>
       </memberdef>
       <memberdef kind="function" id="classevab_1_1_boxy_1a4d5ebf6df96aa1edf1d5b3e2468856aa" prot="public" static="yes" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
@@ -235,7 +303,50 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/evabBoxy.h" line="69" column="21"/>
+        <location file="src/evabBoxy.h" line="80" column="21"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="private-static-func">
+      <memberdef kind="function" id="classevab_1_1_boxy_1a144933f80d988694886a8ca740bf401c" prot="private" static="yes" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>static void evab::Boxy::begin</definition>
+        <argsstring>(Screen *aScreen, ElementBase *aGround)</argsstring>
+        <name>begin</name>
+        <qualifiedname>evab::Boxy::begin</qualifiedname>
+        <param>
+          <type><ref refid="classevab_1_1_screen" kindref="compound">Screen</ref> *</type>
+          <declname>aScreen</declname>
+        </param>
+        <param>
+          <type><ref refid="classevab_1_1_element_base" kindref="compound">ElementBase</ref> *</type>
+          <declname>aGround</declname>
+        </param>
+        <briefdescription>
+<para>Common setup logic for all Begin overloads. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>aScreen</parametername>
+</parameternamelist>
+<parameterdescription>
+<para><ref refid="classevab_1_1_screen" kindref="compound">Screen</ref> instance to install </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>aGround</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Ground element to display </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="src/evabBoxy.h" line="89" column="21"/>
       </memberdef>
     </sectiondef>
     <sectiondef kind="private-func">
@@ -276,7 +387,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="src/evabBoxy.h" line="78" column="14"/>
+        <location file="src/evabBoxy.h" line="97" column="14"/>
       </memberdef>
     </sectiondef>
     <briefdescription>
@@ -307,9 +418,11 @@
         </childnode>
       </node>
     </collaborationgraph>
-    <location file="src/evabBoxy.h" line="18" column="5" bodyfile="src/evabBoxy.h" bodystart="19" bodyend="84"/>
+    <location file="src/evabBoxy.h" line="18" column="5" bodyfile="src/evabBoxy.h" bodystart="19" bodyend="103"/>
     <listofallmembers>
       <member refid="classevab_1_1_boxy_1a8feff22f64a5b6fb21fecfd986bcc1e4" prot="public" virt="non-virtual"><scope>evab::Boxy</scope><name>Begin</name></member>
+      <member refid="classevab_1_1_boxy_1a6327f94fd8b73025996f84e1269f3da0" prot="public" virt="non-virtual"><scope>evab::Boxy</scope><name>Begin</name></member>
+      <member refid="classevab_1_1_boxy_1a144933f80d988694886a8ca740bf401c" prot="private" virt="non-virtual"><scope>evab::Boxy</scope><name>begin</name></member>
       <member refid="classevab_1_1_boxy_1a412dad651445acc7bcd0e34de373dc99" prot="public" virt="non-virtual"><scope>evab::Boxy</scope><name>GetScreen</name></member>
       <member refid="classevab_1_1_boxy_1ad497c4dfe6634762aa2a1cee62a0e7a8" prot="public" virt="non-virtual"><scope>evab::Boxy</scope><name>Instance</name></member>
       <member refid="classevab_1_1_boxy_1ab2ef4e020e421bdaf47556e62444f391" prot="private" virt="non-virtual"><scope>evab::Boxy</scope><name>invoke</name></member>

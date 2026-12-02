@@ -607,10 +607,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#the-eva-boxy-ground-hardware-dispatch" class="md-nav__link">
+  <a href="#4-the-eva-boxy-ground-hardware-dispatch" class="md-nav__link">
     <span class="md-ellipsis">
       
-        The EVA Boxy Ground &amp; Hardware Dispatch
+        4. The EVA Boxy Ground &amp; Hardware Dispatch
       
     </span>
   </a>
@@ -1201,10 +1201,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#the-eva-boxy-ground-hardware-dispatch" class="md-nav__link">
+  <a href="#4-the-eva-boxy-ground-hardware-dispatch" class="md-nav__link">
     <span class="md-ellipsis">
       
-        The EVA Boxy Ground &amp; Hardware Dispatch
+        4. The EVA Boxy Ground &amp; Hardware Dispatch
       
     </span>
   </a>
@@ -1298,7 +1298,7 @@
 </code></pre></div>
 
 <hr />
-<h2 id="the-eva-boxy-ground-hardware-dispatch">The EVA Boxy Ground &amp; Hardware Dispatch<a class="headerlink" href="#the-eva-boxy-ground-hardware-dispatch" title="Permanent link">&para;</a></h2>
+<h2 id="4-the-eva-boxy-ground-hardware-dispatch">4. The EVA Boxy Ground &amp; Hardware Dispatch<a class="headerlink" href="#4-the-eva-boxy-ground-hardware-dispatch" title="Permanent link">&para;</a></h2>
 <p>At the base of every application is the central <code>EVA Boxy</code> ground. It bridges reactive hardware events to the active UI hierarchy and manages the display pipeline:</p>
 <div class="codehilite"><pre><span></span><code><span class="c1">// 1. Define your top-level layout layer</span>
 <span class="k">class</span><span class="w"> </span><span class="nc">HomeForm</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="k">public</span><span class="w"> </span><span class="n">LayoutBase</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="c1">// or any other ElementBase </span>
@@ -1317,7 +1317,7 @@
 
 <span class="kt">void</span><span class="w"> </span><span class="nf">setup</span><span class="p">()</span><span class="w"> </span><span class="p">{</span>
 <span class="w">    </span><span class="c1">// Initialize display driver, font, and active root layer</span>
-<span class="w">    </span><span class="n">Boxy</span><span class="o">::</span><span class="n">Begin</span><span class="o">&lt;</span><span class="n">ScreenSSD1306</span><span class="p">,</span><span class="w"> </span><span class="n">Font8Sharp</span><span class="o">&gt;</span><span class="p">(</span><span class="o">&amp;</span><span class="n">mGroundLayer</span><span class="p">);</span>
+<span class="w">    </span><span class="n">Boxy</span><span class="o">::</span><span class="n">Begin</span><span class="o">&lt;</span><span class="n">ScreenSSD1306</span><span class="p">,</span><span class="w"> </span><span class="n">Font8Sharp</span><span class="o">&gt;</span><span class="p">(</span><span class="o">&amp;</span><span class="n">mGroundLayer</span><span class="p">,</span><span class="w"> </span><span class="mf">800000L</span><span class="p">,</span><span class="w"> </span><span class="mi">64</span><span class="p">););</span>
 <span class="p">}</span>
 
 <span class="kt">void</span><span class="w"> </span><span class="nf">loop</span><span class="p">()</span><span class="w"> </span><span class="p">{</span>
