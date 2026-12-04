@@ -28,6 +28,8 @@ void InputFloat::drawer(Screen *aScreen, Coor aPos, Coor aSize, unsigned char aI
 {
   char buffer[20];
   if (abs(mValue) < 1)
+    dtostrf(mValue, 1, 3, buffer);
+  else if (abs(mValue) < 10)
     dtostrf(mValue, 1, 2, buffer);
   else
     dtostrf(mValue, 1, 1, buffer);
