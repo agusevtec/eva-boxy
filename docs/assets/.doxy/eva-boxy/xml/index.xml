@@ -41,10 +41,12 @@
     <member refid="classevab_1_1_boxy_1a19139a262d040ad6307416a87f1dcfbc" kind="variable"><name>mGround</name></member>
     <member refid="classevab_1_1_boxy_1add3cf5026659bdd377f6c99e5dd96214" kind="variable"><name>mMessageTimer</name></member>
     <member refid="classevab_1_1_boxy_1a8feff22f64a5b6fb21fecfd986bcc1e4" kind="function"><name>Begin</name></member>
+    <member refid="classevab_1_1_boxy_1a6327f94fd8b73025996f84e1269f3da0" kind="function"><name>Begin</name></member>
     <member refid="classevab_1_1_boxy_1a087c7b44197fde12c104519ac261a04e" kind="function"><name>Key</name></member>
     <member refid="classevab_1_1_boxy_1a412dad651445acc7bcd0e34de373dc99" kind="function"><name>GetScreen</name></member>
     <member refid="classevab_1_1_boxy_1ad497c4dfe6634762aa2a1cee62a0e7a8" kind="function"><name>Instance</name></member>
     <member refid="classevab_1_1_boxy_1a4d5ebf6df96aa1edf1d5b3e2468856aa" kind="function"><name>Message</name></member>
+    <member refid="classevab_1_1_boxy_1a144933f80d988694886a8ca740bf401c" kind="function"><name>begin</name></member>
     <member refid="classevab_1_1_boxy_1ab2ef4e020e421bdaf47556e62444f391" kind="function"><name>invoke</name></member>
   </compound>
   <compound refid="structevab_1_1_center_align" kind="struct"><name>evab::CenterAlign</name>

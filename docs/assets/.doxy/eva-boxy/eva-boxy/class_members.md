@@ -6,6 +6,7 @@
 ## b
 
 * **Begin** ([**evab::Boxy**](classevab_1_1_boxy.md))
+* **begin** ([**evab::Boxy**](classevab_1_1_boxy.md))
 * **blockFill** ([**evab::StretchBar**](classevab_1_1_stretch_bar.md), [**evab::StretchBarPx**](classevab_1_1_stretch_bar_px.md))
 
 

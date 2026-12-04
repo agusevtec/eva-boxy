@@ -27,11 +27,14 @@ namespace evab
         {
             static TFont font;
             static TScreen screen(&font, args...);
-            auto instance = Instance();
-            instance->mScreen = &screen;
-            instance->mGround = aGround;
-            if (instance->mGround)
-                instance->mGround->Draw(instance->mScreen, {0, 0}, instance->mScreen->Size(), 1);
+            begin(&screen, aGround);
+        }
+
+        template <class TScreen, typename... Args>
+        static void Begin(ElementBase *aGround, Args &&...args)
+        {
+            static TScreen screen(args...);
+            begin(&screen, aGround);
         }
 
         static void Key(Keys aKey);
@@ -43,12 +46,14 @@ namespace evab
         static void Message(const __FlashStringHelper *, const char *aText);
 
     private:
+        static void begin(Screen *aScreen, ElementBase *aGround);
+
         void invoke(void *, eva::CallbackInfo) override;
 
     private:
         Screen *mScreen;                        
         ElementBase *mGround;                   
-        eva::DelayTimer mMessageTimer = {this}; 
+        eva::DelayTimer mMessageTimer {this};   
     };
 }
 ```
